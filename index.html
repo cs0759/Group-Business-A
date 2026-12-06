@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Shelf | NJIT Student Bookstore Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-banner">STUDENT PROJECT DEMO · Sample prices, fictional availability and simulated checkout. Not affiliated with NJIT.</div>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Campus Shelf home"><span class="brand-icon">▥</span> campus<span class="brand-accent">shelf.</span></a>
+      <nav class="main-nav" aria-label="Browse by subject">
+        <button class="nav-link active" data-subject="All">All books</button>
+        <button class="nav-link" data-subject="Psychology">Psychology</button>
+        <button class="nav-link" data-subject="Technology">Technology</button>
+        <button class="nav-link" data-subject="Philosophy">Philosophy</button>
+        <button class="nav-link" data-subject="Literature">Literature & culture</button>
+      <a class="nav-link" href="#about">About</a>
+      </nav>
+      <button class="cart-open" id="cartOpen" aria-label="Open shopping cart"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="23" height="23"><path d="M3 4h2l2 12h12l2-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg> <span>Cart</span><span id="cartCount" class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="homeView" class="home-view">
+      <section class="hero">
+        <div class="hero-content wrap">
+          <p class="eyebrow">THE STUDENT BOOK EDIT</p>
+          <h1>For the curious mind.</h1>
+          <p class="hero-desc">Explore philosophy, psychology, and technology. Discover the ideas that shape our understanding of the world — and its future.</p>
+          <div class="search-area">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+              <input id="searchInput" type="search" autocomplete="off" placeholder="Search books, titles, authors..." aria-label="Search books" aria-controls="suggestions" aria-expanded="false">
+              <button id="clearSearch" class="clear-search" aria-label="Clear search" hidden>×</button>
+              <div id="suggestions" class="suggestions" role="listbox" hidden></div>
+            </div>
+            <button class="primary-btn search-button" id="searchButton">Search books <span>↗</span></button>
+          </div>
+          <fieldset class="search-filters" aria-label="Search by"><legend>SEARCH BY</legend><label><input type="radio" name="searchBy" value="title" checked> Title</label><label><input type="radio" name="searchBy" value="author"> Author</label><label><input type="radio" name="searchBy" value="isbn"> ISBN</label></fieldset>
+          <p class="hero-footnote">10 handpicked reads · Search by title, author, or ISBN</p>
+        </div>
+        <div class="hero-decoration" aria-hidden="true"><div class="deco-ring"><span>DISCOVER</span><span>LEARN</span><span>EXPLORE</span></div><div class="deco-book"></div></div>
+      </section>
+      <section class="books-section wrap" id="booksSection">
+        <div class="section-top"><div><p class="eyebrow">THE COLLECTION / 001</p><h2 id="collectionTitle">The NJIT student reading list <span>↗</span></h2><p class="section-sub" id="collectionSub">Ten selected reads for curious NJIT students, from classical philosophy to artificial intelligence.</p></div><div class="results-label" id="resultsLabel">10 BOOKS</div></div>
+        <div class="book-grid" id="bookGrid"></div>
+        <div class="empty-results" id="emptyResults" hidden><h3>No matching books found.</h3><p>Try another title, author, ISBN, or subject.</p><button class="outline-btn" id="resetSearch">View all books</button></div>
+      </section>
+    </section>
+    <section id="detailView" class="detail-view wrap" hidden></section>
+    <section id="checkoutView" class="checkout-page wrap" hidden></section>
+    <section id="confirmationView" class="confirmation-page wrap" hidden></section>
+  </main>
+  <section id="about" class="wrap about-section"><p class="eyebrow">ABOUT CAMPUS SHELF</p><h2>Knowledge begins with curiosity.</h2><p>Campus Shelf is a student bookstore concept inspired by the Sage archetype. Our collection brings together philosophy, psychology, literature and technology for NJIT students who want to question assumptions, deepen their understanding and explore new ideas.</p></section>
+  <footer class="footer"><div class="wrap footer-inner"><div><strong>campus<span class="brand-accent">shelf.</span></strong><p>Books for the endlessly curious.</p></div><p>Independent student coursework demo · Not affiliated with NJIT · No real orders or payments</p><span>© 2026 Campus Shelf</span></div></footer>
+  <div id="cartBackdrop" class="backdrop" hidden></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping cart" aria-modal="true" role="dialog" hidden><div class="drawer-top"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping cart <span id="drawerCount">(0)</span></h2></div><button class="icon-close" id="cartClose" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div id="cartBottom" class="cart-bottom"></div></aside>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
