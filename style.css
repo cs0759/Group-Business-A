@@ -75,3 +75,9 @@ body{font-family:'DM Sans',Arial,sans-serif}
   .book-cover img { max-width: 100%; max-height: 100%; height: 100%; width: auto; object-fit: contain; }
   .book-cover .image-fallback { width: 85%; height: 90%; max-width: 210px; }
 }
+
+/* About us: student mission */
+.about-section { max-width: 1560px; padding: 48px clamp(20px, 3vw, 46px); scroll-margin-top: 150px; background: var(--sage); }
+.about-section h2 { font-size: clamp(34px, 5vw, 64px); line-height: 1.05; margin: 12px 0 22px; }
+.about-section p:not(.eyebrow) { max-width: 850px; font-size: 17px; line-height: 1.75; }
+.about-section p.about-disclaimer { font-size: 12px; }
