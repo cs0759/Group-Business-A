@@ -60,6 +60,7 @@ window.addEventListener('hashchange',()=>{if(location.hash==='#home'||!location.
 document.querySelector('a[href="#about"]').addEventListener('click',e=>{
   e.preventDefault();
   closeCart();
+  if($('homeView').hidden)setView('homeView');
   $('suggestions').hidden=true;
   $('searchInput').setAttribute('aria-expanded','false');
   if(location.hash!=='#about')location.hash='about';
