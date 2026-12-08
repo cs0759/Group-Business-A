@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>undergrad. | NJIT Student Bookstore Demo</title>
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <div class="demo-banner">STUDENT PROJECT DEMO · Sample prices, fictional availability and simulated checkout. Not affiliated with NJIT.</div>
@@ -17,7 +17,7 @@
         <button class="nav-link" data-subject="Technology">Technology</button>
         <button class="nav-link" data-subject="Philosophy">Philosophy</button>
         <button class="nav-link" data-subject="Literature">Literature & culture</button>
-      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#about">About us</a>
       </nav>
       <button class="cart-open" id="cartOpen" aria-label="Open shopping cart"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="23" height="23"><path d="M3 4h2l2 12h12l2-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg> <span>Cart</span><span id="cartCount" class="cart-count">0</span></button>
     </div>
@@ -82,11 +82,17 @@
     <section id="checkoutView" class="checkout-page wrap" hidden></section>
     <section id="confirmationView" class="confirmation-page wrap" hidden></section>
   </main>
-  <section id="about" class="wrap about-section"><p class="eyebrow">ABOUT CAMPUS SHELF</p><h2>Read outside the syllabus.</h2><p>undergrad. is a student bookstore concept inspired by the Sage archetype. Our collection brings together philosophy, psychology, literature and technology for NJIT students who want to question assumptions, deepen their understanding and explore new ideas.</p></section>
+  <section id="about" class="wrap about-section" aria-labelledby="about-title" tabindex="-1">
+    <p class="eyebrow">ABOUT UNDERGRAD. / 002</p>
+    <h2 id="about-title">By students. For students.</h2>
+    <p>We're a student-run bookstore concept built around a simple idea: getting the books you need for university shouldn't break the bank. We believe in discounted rates, affordable used textbooks and giving good books a second life.</p>
+    <p>Our approach to building the collection uses AI-assisted research to identify textbooks used in university courses, helping us decide which titles to feature. We want to make finding relevant, affordable course materials a little easier for every student.</p>
+    <p class="about-disclaimer">A student coursework project. Prices and availability are simulated; no real textbook sales or automated course-matching service are offered.</p>
+  </section>
   <footer class="footer"><div class="wrap footer-inner"><div><strong>under<span class="brand-accent">grad.</span></strong><p>Books for the endlessly curious.</p></div><p>Independent student coursework demo · Not affiliated with NJIT · No real orders or payments</p><span>© 2026 undergrad.</span></div></footer>
   <div id="cartBackdrop" class="backdrop" hidden></div>
   <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping cart" aria-modal="true" role="dialog" hidden><div class="drawer-top"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping cart <span id="drawerCount">(0)</span></h2></div><button class="icon-close" id="cartClose" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div id="cartBottom" class="cart-bottom"></div></aside>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
