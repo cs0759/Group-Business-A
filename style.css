@@ -43,3 +43,26 @@ body{font-family:'DM Sans',Arial,sans-serif}
 .toast{background:#26334f}
 @media(max-width:800px){.header-inner{height:auto}.hero-content{padding-top:24px}.campus-collage{grid-template-columns:repeat(8,minmax(0,1fr));grid-auto-rows:38px;gap:4px}.hero h1{font-size:clamp(44px,10vw,75px)}}
 @media(max-width:440px){.campus-collage{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:32px}.brand{font-size:25px}}
+
+/* Desktop readability */
+@media (min-width: 801px) {
+  .header-inner { height: 80px; gap: 20px; }
+  .main-nav { gap: clamp(12px, 1.7vw, 28px); }
+  .nav-link { font-size: 15px; font-weight: 700; }
+  .cart-open { font-size: 15px; }
+  .search-box input { font-size: 17px; padding-block: 19px; }
+  .search-button { font-size: 16px; }
+  .search-filters { font-size: 15px; }
+  .search-filters legend { font-size: 12px; }
+  .suggestion strong { font-size: 15px; }
+  .suggestion small { font-size: 13px; }
+  .book-title { font-size: 18px; line-height: 1.35; min-height: 49px; }
+  .book-author { font-size: 15px; line-height: 1.5; }
+  .book-subject { font-size: 12px; }
+  .price { font-size: 17px; }
+  .section-sub { font-size: 15px; }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+  .header-inner { padding-inline: 20px; gap: 12px; flex-wrap: wrap; height: auto; padding-block: 12px; }
+  .main-nav { order: 3; width: 100%; justify-content: flex-start; overflow-x: auto; }
+}
