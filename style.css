@@ -3,18 +3,43 @@
 
 .about-section{padding-top:45px;padding-bottom:55px;border-top:1px solid var(--line);scroll-margin-top:120px}.about-section h2{font:32px Georgia,serif;margin:12px 0}.about-section p:not(.eyebrow){max-width:690px;line-height:1.8;color:var(--muted);font-size:14px}
 
-/* Dark academia theme */
-:root{--ink:#f2e9dc;--muted:#c3b29e;--cream:#201711;--paper:#30231b;--sage:#241a13;--olive:#803d35;--line:#554235;--bright:#d4b17d}body{color-scheme:dark}button,input,select{color:inherit}.demo-banner{background:#38271e;color:#e4cda9}.header{background:#17120e}.brand-accent,.eyebrow,.results-label,.book-subject,.section-top h2 span{color:#d5ad79}.nav-link{color:#e1d4c2}.nav-link:hover,.nav-link.active{color:#f1c58b}.nav-link.active{box-shadow:inset 0 -2px #d5ad79}.cart-open,.search-box,.suggestions,.suggestion,.cart-drawer,.review-box,.customer-card,.form-field input,.form-field select,.pay-method{background:#30241c;color:var(--ink);border-color:var(--line)}.hero{background:linear-gradient(90deg,#160f0bee 0%,#160f0bd9 34%,#160f0b25 75%),url('library.jpg') center 48%/cover no-repeat;min-height:510px;overflow:visible}.hero-decoration{display:none}.hero h1{font-family:'DM Sans',Arial,sans-serif;font-weight:700;letter-spacing:-2px;max-width:650px;color:#fff5e6}.hero-desc,.hero-footnote,.search-filters,.search-filters legend,.section-sub,.book-author,.footer p,.footer span{color:#d0bfaa}.search-area{max-width:620px}.search-box input::placeholder{color:#c8b8a5}.primary-btn:hover{background:#a15143}.suggestion:hover,.suggestion:focus{background:#49372a}.book-cover,.detail-image,.cart-line img{background:#35271e;border-color:#594434}.book-badge{background:#473327;color:#f6e8d3}.quick-add,.outline-btn{color:#f1d3a9;border-color:#9e7958}.quick-add:hover{background:#803d35}.footer{background:#17120e}.back-link,.remove-btn,.clear-search{color:#d5ad79}.section-top h2{font-family:'DM Sans',Arial,sans-serif;font-weight:600}.about-section{color:var(--ink)}.form-section,.shipping-detail,.demo-note,.confirmation-content,.customer-card,.review-box,.checkout-form{background-color:#30241c;color:var(--ink)}.pay-method.selected{background:#50352a;border-color:#d5ad79}.detail-description,.detail-author,.detail-isbn,.checkout-caption,.cart-bottom p,.empty-cart p{color:#cdbba5}@media(max-width:700px){.hero{background-position:65% center;background-image:linear-gradient(90deg,#160f0be8,#160f0b80),url('library.jpg')}.hero h1{font-size:46px}.hero-content{padding-top:55px}}
 
-/* Editorial refinement — issue #1 */
-:root{--ink:#302821;--muted:#706054;--cream:#f5efe4;--paper:#fffaf2;--sage:#e5d9c8;--olive:#71352f;--line:#d6c7b5;--bright:#a68b70}
-body{color-scheme:light}.demo-banner{background:#71352f;color:#fffaf2;padding:5px 16px}.header{background:var(--cream)}.header-inner{height:62px}.brand-accent,.eyebrow,.results-label,.book-subject,.section-top h2 span{color:#79583e}.nav-link{color:#55463a}.nav-link:hover,.nav-link.active{color:var(--olive)}.nav-link.active{box-shadow:inset 0 -2px var(--olive)}
-.cart-open,.search-box,.suggestions,.suggestion,.cart-drawer,.customer-card,.form-field input,.form-field select,.pay-method{background:var(--paper);color:var(--ink);border-color:var(--line)}
-.hero{min-height:0;background:#e5d9c8;isolation:isolate}.hero:before{content:'';position:absolute;inset:0 0 0 54%;background:url('library.jpg') center 48%/cover no-repeat;z-index:-1}.hero:after{content:'';position:absolute;inset:12px 12px 12px 55%;border:1px solid #f5efe455;pointer-events:none;z-index:-1}.hero-content{padding-top:24px;padding-bottom:22px}.hero h1{font-size:clamp(34px,4vw,53px);letter-spacing:-2px;color:var(--ink);max-width:52%;margin-bottom:10px}.hero .eyebrow{margin-bottom:10px}.hero-desc{max-width:46%;font-size:13px;line-height:1.5;margin-bottom:14px}.hero-desc,.hero-footnote,.search-filters,.search-filters legend,.section-sub,.book-author,.footer p,.footer span{color:#706054}.search-area{max-width:48%;gap:7px}.search-box{border-radius:2px}.search-box input{padding:11px 0}.search-box input::placeholder{color:#706054}.search-button{padding:11px 14px;border-radius:2px}.search-filters{margin-top:9px;gap:12px}.hero-footnote{margin-top:9px}.suggestion:hover,.suggestion:focus{background:#e5d9c8}.books-section{padding-top:24px;padding-bottom:55px}.section-top{padding-bottom:12px;margin-bottom:15px}.section-top .eyebrow{margin-bottom:5px}.section-top h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:32px}.section-sub{margin-top:5px}.book-grid{gap:22px 18px}.book-cover,.detail-image,.cart-line img{background:#e8ddcd;border-color:#d6c7b5}.book-cover{height:185px;padding:12px;border-radius:1px}.book-cover .image-fallback{height:155px;width:105px}.book-badge{background:#fffaf2;color:#55463a}.book-info{padding:8px 0}.book-title{margin:4px 0;min-height:34px}.book-author{margin-bottom:5px}.quick-add,.outline-btn{color:var(--olive);border-color:#a68b70}.quick-add:hover{color:white}.footer{background:#e5d9c8}.back-link,.remove-btn,.clear-search{color:#71352f}.form-section,.shipping-detail,.demo-note,.confirmation-content,.checkout-form{background:transparent;color:var(--ink)}.review-box,.pay-method.selected{background:#e8ddcd;color:var(--ink);border-color:var(--line)}.detail-description,.detail-author,.detail-isbn,.checkout-caption,.cart-bottom p,.empty-cart p,.form-field label,.customer-grid p,.confirmation-content .lead{color:#706054}button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#71352f}
-@media(max-width:800px){.header-inner{height:auto}.hero:before{inset:0 0 auto;height:190px;background-position:center 48%}.hero:after{display:none}.hero-content{padding-top:210px;padding-bottom:22px}.hero h1,.hero-desc,.search-area{max-width:100%}.hero h1{font-size:40px}.search-area{flex-direction:row}.search-button{width:auto}.search-box{min-height:42px}.book-cover{height:185px}.section-top h2{font-size:27px}}
-
-/* Readability and cover presentation — issue #2 */
-.nav-link{font-size:15px;font-weight:600;color:#44372e;padding:12px 1px}.main-nav{gap:20px}.hero-desc{font-size:16px;font-weight:500;line-height:1.5;color:#493b30}.hero .eyebrow,.search-filters legend,.results-label{font-size:11px;color:#60452f}.search-filters,.hero-footnote{font-size:13px;color:#493b30}.search-box input,.search-button,.cart-open{font-size:14px}.section-sub{font-size:14px;color:#514236}.book-subject{font-size:11px;font-weight:700;color:#69482e;letter-spacing:1px}.book-title{font-size:16px;font-weight:700;line-height:1.35;min-height:43px}.book-author{font-size:14px;font-weight:500;color:#514236;line-height:1.4;min-height:20px}.price{font-size:16px}.book-cover{height:210px;padding:0;background:transparent;border:0;overflow:visible}.book-cover img{height:100%;max-height:none;max-width:100%;object-fit:contain;box-shadow:3px 5px 9px #30282126}.book-cover .image-fallback{height:100%;width:140px;max-width:100%}.book-badge{top:5px;left:5px;border:1px solid var(--line);z-index:1}.book-info{padding:10px 0}.quick-add{width:38px;height:38px}.book-grid{gap:22px 18px}.hero-content{padding-top:20px;padding-bottom:18px}.section-top{margin-bottom:12px}.books-section{padding-top:20px}
-@media(max-width:1150px){.main-nav{gap:12px}.nav-link{font-size:14px}.header-inner{gap:14px;padding-left:22px;padding-right:22px}}
-@media(max-width:800px){.hero-content{padding-top:210px;padding-bottom:20px}.hero-desc{max-width:100%}.book-cover{height:210px}.book-title{font-size:16px}.main-nav{gap:18px}.nav-link{font-size:15px}.search-filters{flex-wrap:wrap}.book-author{font-size:14px}}
-@media(max-width:440px){.book-cover{height:190px}.book-title{font-size:16px}.search-filters{gap:9px}.search-box input{font-size:14px}.search-button span{margin-left:5px}}
+/* undergrad. — cool editorial identity */
+:root{--ink:#202637;--muted:#505c70;--cream:#f5f6fa;--paper:#fff;--sage:#e9edf6;--olive:#344b9a;--line:#d6dce8;--bright:#d9d9f7}
+body{font-family:'DM Sans',Arial,sans-serif}
+.demo-banner{background:#26334f;color:#fff}
+.header-inner{height:68px}
+.brand{font-size:30px;letter-spacing:-2px;font-weight:700}
+.brand-icon{border-radius:3px;background:#344b9a;font-size:22px;vertical-align:2px}
+.brand-accent{color:#344b9a}
+.nav-link,.hero-desc,.search-filters,.search-filters legend,.hero-footnote,.section-sub,.book-author,.book-subject,.results-label,.eyebrow{color:#505c70}
+.hero{min-height:0;background:#e9edf6;overflow:visible}
+.hero-content{max-width:1440px;padding-top:30px;padding-bottom:24px}
+.hero h1{font-family:'DM Sans',Arial,sans-serif;font-size:clamp(48px,8vw,112px);font-weight:700;letter-spacing:-.075em;line-height:.98;margin:0 0 12px}
+.hero .eyebrow{margin-bottom:12px}
+.hero-desc{max-width:none;margin-bottom:20px;font-size:16px}
+.campus-collage{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));grid-auto-rows:clamp(35px,4.1vw,65px);grid-auto-flow:dense;gap:5px;margin-bottom:22px}
+.collage-tile{display:block;width:100%;height:100%;object-fit:cover;grid-column:span 2;grid-row:span 2;min-width:0;min-height:0}
+.collage-tile:nth-child(5n+1){grid-column:span 4;grid-row:span 3}
+.collage-tile:nth-child(5n+2){grid-column:span 3;grid-row:span 2}
+.collage-tile:nth-child(5n+3){grid-column:span 2;grid-row:span 3}
+.search-area{width:min(800px,100%)}
+.search-box{border-color:#b8c2d7;border-radius:2px}
+.search-box svg{color:#505c70}
+.primary-btn{border-radius:2px;background:#344b9a}
+.primary-btn:hover{background:#263675}
+.search-filters{margin-top:12px;font-size:13px}
+.hero-footnote{margin-top:10px}
+.books-section{padding-top:35px;padding-bottom:60px}
+.section-top h2,.about-section h2,.detail-info h1,.checkout-heading,.confirmation-content h1{font-family:'DM Sans',Arial,sans-serif;font-weight:700;letter-spacing:-.045em}
+.section-top{padding-bottom:16px;margin-bottom:20px}
+.book-cover,.detail-image{background:#e5e9f2;border-color:#d6dce8;border-radius:2px;padding:12px}
+.book-cover img{max-height:100%}
+.book-title{font-size:15px}
+.book-author{font-size:13px}
+.book-subject{font-size:10px}
+.footer,.review-box,.pay-method.selected{background:#e9edf6}
+.back-link,.detail-author,.detail-isbn,.detail-description,.demo-note{color:#505c70}
+.toast{background:#26334f}
+@media(max-width:800px){.header-inner{height:auto}.hero-content{padding-top:24px}.campus-collage{grid-template-columns:repeat(8,minmax(0,1fr));grid-auto-rows:38px;gap:4px}.hero h1{font-size:clamp(44px,10vw,75px)}}
+@media(max-width:440px){.campus-collage{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:32px}.brand{font-size:25px}}
