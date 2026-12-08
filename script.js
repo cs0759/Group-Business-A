@@ -55,3 +55,14 @@ $('searchInput').addEventListener('input',updateSuggestions);$('searchInput').ad
 renderBooks();updateCartBadge();if(location.hash.startsWith('#book-'))detail(Number(location.hash.slice(6)));else if(location.hash==='#checkout'){if(countItems())checkout();else location.hash='home'}
 
 window.addEventListener('hashchange',()=>{if(location.hash==='#home'||!location.hash){if(!$('detailView').hidden)applyFilter()}else if(location.hash.startsWith('#book-')){const id=Number(location.hash.slice(6));if(books.some(b=>b.id===id))detail(id)}});
+
+// Keep About navigation reliable even when the storefront is showing another view.
+document.querySelector('a[href="#about"]').addEventListener('click',e=>{
+  e.preventDefault();
+  closeCart();
+  $('suggestions').hidden=true;
+  $('searchInput').setAttribute('aria-expanded','false');
+  if(location.hash!=='#about')location.hash='about';
+  $('about').focus({preventScroll:true});
+  $('about').scrollIntoView({block:'start',behavior:'instant'});
+});
