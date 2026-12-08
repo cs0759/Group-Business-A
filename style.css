@@ -81,3 +81,9 @@ body{font-family:'DM Sans',Arial,sans-serif}
 .about-section h2 { font-size: clamp(34px, 5vw, 64px); line-height: 1.05; margin: 12px 0 22px; }
 .about-section p:not(.eyebrow) { max-width: 850px; font-size: 17px; line-height: 1.75; }
 .about-section p.about-disclaimer { font-size: 12px; }
+
+/* About Us editorial section */
+.about-section{max-width:1560px;padding:48px clamp(20px,3vw,46px) 56px;scroll-margin-top:145px;background:var(--sage)}
+.about-section h2{font-size:clamp(32px,5vw,64px);line-height:1.05;margin:12px 0 20px}
+.about-section p:not(.eyebrow){font-size:17px;max-width:780px;line-height:1.7}
+.about-section p.about-disclaimer{font-size:12px}
